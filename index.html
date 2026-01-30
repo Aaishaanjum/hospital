@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Hospital Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button onclick="logout()">Logout</button>
+
+<h1>🏥 Hospital Management System</h1>
+
+<div class="card">
+  <h3>Bed & Room Availability</h3>
+  <p>Beds: <span id="beds">10</span></p>
+  <p>AC Rooms: <span id="ac">5</span></p>
+  <p>Non-AC Rooms: <span id="nonac">8</span></p>
+  <button onclick="bookBed()">Book Bed</button>
+</div>
+
+<div class="card">
+  <h3>Patient Registration</h3>
+  <input id="pname" placeholder="Patient Name">
+  <input id="age" type="number" placeholder="Age">
+  <button onclick="registerPatient()">Register</button>
+</div>
+
+<div class="card">
+  <h3>Blood Test Booking</h3>
+  <select>
+    <option>Blood Test</option>
+    <option>Sugar Test</option>
+    <option>Thyroid Test</option>
+  </select>
+  <button onclick="bookTest()">Book Test</button>
+</div>
+
+<div class="card">
+  <h3>Medicine Stock</h3>
+  <p>Paracetamol: <span id="para">20</span></p>
+  <button onclick="useMedicine()">Use</button>
+</div>
+
+<div class="card emergency">
+  <h3>🚨 Emergency</h3>
+  <button onclick="callNurse()">Call Nurse</button>
+</div>
+
+<div class="card">
+  <h3>💬 Patient Help (Chat)</h3>
+  <div id="chatbox"></div>
+  <input id="userinput" placeholder="Ask your problem">
+  <button onclick="ask()">Ask</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
